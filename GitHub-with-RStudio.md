@@ -1,4 +1,3 @@
-## RStudio and GitHub
 Luckily for us statisticians, projects in RStudio are easily integrated with Git and GitHub. You can modify, add, commit, branch, and view file histories directly within RStudio. 
 
 ## Getting Started
@@ -33,5 +32,3 @@ If there is a remote repo (on GitHub) that's not already a local repo...
 
 * "New Project" > "New Directory" > "Empty Project"
 * Name the project and check "Create a git repository"
-
-## Branching, Forking
