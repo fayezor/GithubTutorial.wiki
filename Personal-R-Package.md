@@ -66,7 +66,7 @@ cat_function <- function(love=TRUE){
 }
 ```
 
-#### Process your documentation (using document function in devtools package)
+#### Process your documentation
 
 ```R
 setwd("./cats")
