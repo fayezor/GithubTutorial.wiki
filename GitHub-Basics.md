@@ -52,8 +52,6 @@
 
 ![Diagram](http://image.slidesharecdn.com/gitbranchstregagycasestudywoogenius-140314152231-phpapp01/95/git-branch-stregagy-case-study-2-638.jpg?cb=1413975847)
 
-## Basic Workflow
-
 ## Create new repository
 
 If this is your first time, see [here](https://help.github.com/articles/set-up-git/) for the GitHub guide on how to set up and authenticate git.
@@ -63,8 +61,8 @@ _e.g. For when you just got some stuff from a collaborator and want to start a f
 
 First, create new directory to contain the project and go into it.
 ```bash
-mkdir project_dir
-cd project_dir
+mkdir projectdir
+cd projectcat
 ```
 
 **git init** initializes `git` version control on the directory. 
@@ -106,12 +104,12 @@ git commit -m "First commit"
 Congratulations! You now have a local git repository. 
 
 #### Connect to GitHub
-Now, in order for other users to see your work, you'll need to connect it to GitHub. 
+You could just stop there, but in order for other users to see (or request to edit) your work, you'll need to connect it to GitHub. 
 
 * Go to GitHub website and log in
 * Click "Repository"
 * Click "New" on upper right
-* Name your project; note that this doesn't have to be the same name as the local repository (I've named my project ProjectCat)
+* Name your project; note that this doesn't have to be the same name as the local repository
 * If you don't already have a README, it's good practice to make one. 
 
 Now, go back to the command line to connect your local repository to the remote repository hosted on GitHub. 
@@ -124,12 +122,34 @@ When you're ready, **git push** changes from local repository to the remote repo
 git push -u origin master
 ```
 
-## Typical use
+## Branching and merge
 
-## Contribute to repository
+Let's say you have a complex piece of code that is currently working but is non-optimal. Branching is a feature that allows you to explore changes while keeping the initial code intact. If you like your new changes, you can implement those changes by merging. If not, no harm done. 
 
-## Merge conflicts
+Create a branch called "new_feature", and go into it. This is where we'll work on changes without affecting the original files. `git status` will tell you what branch you're on if you forgot. 
+```bash 
+git branch new_feature
+git checkout new_feature
+git status
+```
 
-## Branching
+Make some changes, add and commit them. Optionally, you can push to GitHub where you'll now be able to see the branch online.
+```bash 
+git push origin new_feature
+```
 
-## Laptop/server code syncing
+If you like the changes, you can go into the master branch, and merge it with the new feature. 
+```
+git checkout master
+git merge new_feature
+```
+
+When you're done with the branch, you can delete it from your local repo. 
+```bash
+git branch -d new_feature
+```
+
+You'll also need to delete it from your remote repo on GitHub. 
+```bash
+git push origin --delete new_feature
+```
