@@ -20,7 +20,7 @@ library(roxygen2)
 Within some parent directory in RStudio, create the R package cats.
 ```R
 setwd("parent_directory")
-create("cats)
+create("cats")
 ```
 
 "cats" will be its own directory, containing the following (currently all empty):
@@ -92,5 +92,5 @@ Since this package was create as an RStudio project, you can easily turn it into
 
 ```R
 #library(devtools)
-install_github('cats', 'fayezor')
+install_github('fayezor/cats')
 ```
