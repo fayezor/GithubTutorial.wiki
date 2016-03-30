@@ -4,7 +4,7 @@ One extremely useful way to use the dynamic duo of RStudio+Github is in writing 
 
 Even if you have just a few functions, wrapping them up into your own personal R package will save you loads of time in your day-to-day workflow. It doesn't have to be about sharing your code, though if that's your eventual aim, you'd already be set up to do so. With the help of the two packages `devtools` and `roxygen2`, the process is dead simple. 
 
-_Taken from: http://hilaryparker.com/2014/04/29/writing-an-r-package-from-scratch/)
+_Taken from: http://hilaryparker.com/2014/04/29/writing-an-r-package-from-scratch/)_
 
 #### Install necessary packages
 
