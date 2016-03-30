@@ -1,12 +1,24 @@
-## Why GitHub?
+## What is Git/GitHub?
+
+* **Git** 
+  * Version control system (VCS) for tracking changes in text files; written by the author of the Linux operating system
+  * Most useful when combined with GitHub
+
+* **GitHub**
+  * The social and user interface that is built on top of the core technology that is **Git**
+  * Allows you to share your code with the world, solicit improvements via pull requests and track issues
+
+## Why use Git+GitHub?
 
 * **Version control**
   * Keep track of changes in code, manuscripts, presentations, and data analysis projects
   * Easily explore differences between changes 
   * Make collaborations easier by merging changes
+  * Easy to undo changes by going back to the snapshots of files saved over time
 
-* **Syncing across platforms**
-  * Sync changes made to code on local laptop or remote server (examples later)
+* **Makes sharing R packages easy**
+  * Any R user can install your package with 2 lines of code; no need for CRAN
+  * These R packages can be accompanied by documentation on accompanying website on GitHub
 
 * **Reproducible research**
   * GitHub is like Facebook for programmers
@@ -14,29 +26,37 @@
   * Studying others' code is an invaluable learning tool
     * Example: Hadley Wickham's [ggplot2 code is all on GitHub](https://github.com/hadley/ggplot2)
 
-## Getting started
+* **Syncing across platforms**
+  * Sync changes made to code on local laptop or remote server (examples later)
 
-If this is your first time, see [here](https://help.github.com/articles/set-up-git/) for the GitHub guide on how to set up and authenticate git.
+## Basic Terminology
 
-#### Basic concepts
-
-* **Git**: Git is an open source program for tracking changes in text files. It was written by the author of the Linux operating system, and is the core technology that GitHub, the social and user interface, is built on top of.
-
-* **Repository**: A repository is the most basic element of GitHub. They're easiest to imagine as a project's folder. 
+* **Repository**: A repository (or repo) is the most basic element of GitHub. They're easiest to imagine as a project's folder. 
   * A repository contains all of the project files (including documentation), and stores each file's revision history.
   * Repositories can have multiple collaborators and can be either public or private.
 
-* **Clone**: A clone is a copy of a repository that lives on your computer(s) instead of on a website's server somewhere.
-  * With your clone you can edit the files in your preferred editor and use Git to keep track of your changes without having to be online. 
-  * The clone is connected to the remote version so that changes can be synced between the two. You can "push" your local changes to the remote to keep them synced.
+* **Remote repository**: This is the version of your project that is hosted on the Internet or remote server (in this case github.com). It can be connected to local clones so that changes can be synced
+  * No changes made here; used only to publish your code and allow others to read or write it
 
-* **Remote**: This is the version of something that is hosted on a server (in this case GitHub.com). It can be connected to local clones so that changes can be synced.
+* **Local repository (_aka_ clone)**: The local repo is the working copy of the repo that lives on your computer instead of on a website's server somewhere.
+  * With the local clone, you can edit the files in your preferred editor and use Git to keep track of your changes without having to be online. 
+  * As you work, you take snapshots ("commits") of the changes you make, which can be "pushed" to the remote repo when yu're ready to sync things up. 
 
-#### Typical usage
+## Three States of Files
+
+* The local repository contains **committed** files, or the snapshots taken of files. 
+
+* A conceptual **working directory** holds files which have been **modified** or **added**. Git tracks changes to files between the working directory and local repository.
+
+* After you've made some changes you're happy with, you can add the modified/added files into a conceptual **staging area**. These **staged** files will wait there to have their changes committed to the local repo.
 
 ![Diagram](http://image.slidesharecdn.com/gitbranchstregagycasestudywoogenius-140314152231-phpapp01/95/git-branch-stregagy-case-study-2-638.jpg?cb=1413975847)
 
+## Basic Workflow
+
 ## Create new repository
+
+If this is your first time, see [here](https://help.github.com/articles/set-up-git/) for the GitHub guide on how to set up and authenticate git.
 
 #### Starting from scratch
 _e.g. For when you just got some stuff from a collaborator and want to start a fresh new analysis._
