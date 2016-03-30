@@ -61,7 +61,7 @@ _e.g. For when you just got some stuff from a collaborator and want to start a f
 
 First, create new directory to contain the project and go into it.
 ```bash
-mkdir projectdir
+mkdir projectcat
 cd projectcat
 ```
 
@@ -92,7 +92,7 @@ _For when you already have an existing project you want to start tracking with g
 
 ```bash
 # Go into the already existing project directory.
-cd project_dir
+cd projectdog
 # Initiate git 
 git init
 # Add all the files to be committed
@@ -118,7 +118,7 @@ git remote add origin https://github.com/fayezor/ProjectCat.git
 ```
 
 When you're ready, **git push** changes from local repository to the remote repository hosted on GitHub, where other users can see your changes. 
-```bash=
+```bash
 git push -u origin master
 ```
 
