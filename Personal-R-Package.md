@@ -46,6 +46,8 @@ cat_function <- function(love=TRUE){
 
 Open `cat_function.R` back up, and add these specially formatted comments at the top. 
 
+These comments will later be compiled into the correct format for package documentation, enabled by the package `roxygen2`.
+
 ```R
 #' A Cat Function
 #'
