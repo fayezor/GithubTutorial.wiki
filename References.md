@@ -1,4 +1,4 @@
-I've only really gone over the bare minimum of capabilities, and there's plenty of good documentation and tutorials online. Here's a sampling to get you started: 
+I've only gone over the bare minimum of capabilities, and there's plenty of good documentation and tutorials online. Googling will get you really far, but here's a sampling to get you started: 
 
 * Git and Github
   * Karl Broman GitHub tutorial: http://kbroman.org/github_tutorial/
