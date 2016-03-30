@@ -122,7 +122,7 @@ When you're ready, **git push** changes from local repository to the remote repo
 git push -u origin master
 ```
 
-## Branching and merge
+## Branching and merging
 
 Let's say you have a complex piece of code that is currently working but is non-optimal. Branching is a feature that allows you to explore changes while keeping the initial code intact. If you like your new changes, you can implement those changes by merging. If not, no harm done. 
 
