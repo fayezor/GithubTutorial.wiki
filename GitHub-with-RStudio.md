@@ -1,24 +1,37 @@
 ## RStudio and GitHub
-Luckily for us statisticians, projects in RStudio are easily integrated with Git and GitHub. 
+Luckily for us statisticians, projects in RStudio are easily integrated with Git and GitHub. You can modify, add, commit, branch, and view file histories directly within RStudio. 
 
-#### Create new RStudio project and track with Git
+## Getting Started
+
+First, you'll need to tell RStudio to use Git as its version control system. 
+
+1. "Tools" > "Global Options"
+2. Click "Git/SVN"
+3. Click "Enable version control interface for RStudio projects"
+4. If necessary, enter the path for your Git or SVN executable where provided. You can also create or add your RSA key for SSH if necessary.
+
+#### Have local repo, want to create RStudio project
+
+If you already have a local repo, in order to integrate its version control features with RStudio, you'll have to turn it into a project. 
+
+* "New Project" > "Existing Directory"
+* Select appropriate directory > "Create Directory"
+
+#### Have remote repo, want to create RStudio project
+
+If there is a remote repo (on GitHub) that's not already a local repo...
+
+* "New Project" > "Version Control" > "Git"
+* Provide repository URL (found on github.com) > "Create Directory"
+
+#### Have RStudio project, want to add version control
+
+* "Project Options" > "Version Control Options" > "Git"
+* Restart RStudio to see Git enabled for the project
+
+#### Create RStudio project AND version control from scratch
 
 * "New Project" > "New Directory" > "Empty Project"
 * Name the project and check "Create a git repository"
-* Create new script to add into the directory
-* After saving the script, it should appear in the "Git" tab in the environment/history panel
-* Click the file you wish to add; the status should turn to green "A" for add
-* Click "Commit", enter in a commit message and submit
 
-You have now committed the current version of this file to your local repository! To push these changes from the local to the remote repository on GitHub...
-
-You have now pushed your commit to GitHub, and should be able to see your files in your GitHub account. The Pull Push buttons in RStudio will now also work. Remember, after each Commit, you have to Push to GitHub, this doesn’t happen automatically.
-
-#### Clone existing GitHub repository into RStudio project
-
-* "New Project" > "Version Control"
-* Enter GitHub repository URL
-
-```bash
-git config remote.origin.url git@github.com:ewenharrison/test.git
-```
+## Branching, Forking
